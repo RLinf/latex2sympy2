@@ -1,7 +1,7 @@
 grammar PS;
 
 options {
-    language=Python3;
+    language=Python2;
 }
 
 WS: [ \t\r\n]+ -> skip;
